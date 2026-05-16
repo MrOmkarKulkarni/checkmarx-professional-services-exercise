@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "severity": "High",
+      "type": "SQL Injection"
+    },
+    {
+      "severity": "Medium",
+      "type": "Information Exposure"
+    },
+    {
+      "severity": "High",
+      "type": "SQL Injection"
+    }
+  ]
+}
